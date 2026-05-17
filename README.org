@@ -1,0 +1,64 @@
+* Agenstation
+/Alice's door to assisted development and deployment with reproducible flavor/
+
+** Preamble
+In the era of assisted software development, vibe coding, agentized workflow and many more - the
+problem of setting up all of the tooling in reproducible way emerges even more. Side-channel attack
+shine with new colours nowadays, trusted-trust dilemma not faced seriously.
+
+** Layout
+- layouts :: A collection of complete templates for rolling out development, deployment and R&D
+  reproducible environment - gate to assisted pipelines. Each sub-folder organized for some common
+  day-to-day requirements.
+
+- init.sh :: Bootstrap/Initialization gateway to the land of reproducibility and determinism.
+  
+#+BEGIN_SRC sh :results value org :results output replace :exports results
+tree  -d ./
+#+end_src
+
+#+RESULTS:
+#+begin_src org
+./
+└── layouts
+    └── agentrix
+        ├── dot
+        ├── guix
+        ├── mdm
+        └── nix
+
+7 directories
+#+end_src
+
+** Principles
+To make all that work in reproducible way on any machine one needs to practice some simple habits,
+as any human practice it might take some time to adopt.
+
+Never ever install anything manually or via ~curl~ fu, add missing software to manifest then
+reconfigure the system. And that is a basis.
+
+Pin the environment (by commit or version) via channel or flake file,
+
+** Contribution
+Human craft for human understanding. Any personalized changes are welcome.
+
+** License 
+Any texts in this repository is covered by GPL v3.0 or later license, see the LICENSE file for the
+full spec.
+
+** Glossary
+- Nix flake file (~flake.nix~) ::
+- manifest ::
+- Guix channel :: 
+  
+** References
+- RDE :: Developer and power user friendly GNU/Linux distribution based on GNU Guix functional
+  package manager; <https://trop.in/rde>.
+- GNU Stow :: Symlink farm manager which takes distinct packages of software and/or data located in
+  separate directories on the filesystem, and makes them appear to be installed in the same place;
+  <https://www.gnu.org/software/stow/>.
+- NixOS :: Declarative builds and deployments; <https://nixos.org/>.
+- Chezmoi :: Manages dotfiles across multiple diverse machines, securely; <https://www.chezmoi.io/>.
+- GNU Guix :: Package manager for GNU/Linux systems, designed to give users more control over their
+  general-purpose and specialized computing environments, and make these easier to reproduce over
+  time and deploy to one or many devices; <https://guix.gnu.org/>.
